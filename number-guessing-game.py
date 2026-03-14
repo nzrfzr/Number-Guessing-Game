@@ -1,9 +1,9 @@
-import random as r
-import os 
+import random as r 
 
 class NumGuess():
-    def __init__(self,range):
-        self.range = range
-        self.target = r.randint(0,range)
-        self.life = 5
-        self.score = 100
+    def __init__(self):
+        self.max = 100
+        self.min = 0
+        self.target = r.randint(0,self.max)
+        self.gamerun = True
+
