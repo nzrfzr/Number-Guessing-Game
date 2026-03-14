@@ -25,3 +25,19 @@ class NumGuess():
             return "!!!!!!!!!!!!!! Jawabannya benar !!!!!!!!!!!!!"
             
     
+    def main(self):
+        print(f"{'='*10} Selamat datang di Number Guessing Game by nzrfzr {'='*10}")
+
+        while self.gamerun:
+            try:
+                guess = int(input(f"Masukkan data ({self.min} - {self.max}): "))
+                print(self.compare(guess))
+                
+
+            except ValueError:
+                print("Input Angka!!")   
+        
+ng = NumGuess()
+
+if __name__ == '__main__':
+    ng.main()
